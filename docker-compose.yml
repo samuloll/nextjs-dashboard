@@ -1,0 +1,10 @@
+services:
+  web:
+    build:
+      context: .
+    volumes:
+      - .:/app
+    ports:
+      - "3002:3000"
+    user: "1002:1002"
+    command: sh -c "pnpm i && pnpm dev"
